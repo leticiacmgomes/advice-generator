@@ -1,0 +1,42 @@
+.advice-box {
+    box-sizing: border-box;
+    background-color:  hsl(217, 19%, 24%);
+    width: 85%;
+    max-width: 500px;
+    border-radius: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5rem 2rem;
+    gap: 2rem;
+    position: relative;
+
+    & h1 {
+        color: hsl(150, 100%, 66%);
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        font-weight: 800;
+    }
+
+    & p {
+        font-size: 28px;
+        font-weight: 800;
+        text-align: center;
+        color: hsl(193, 38%, 86%);
+    }
+    
+    & button {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        top: calc(100% - 20px);
+        background-color: hsl(150, 100%, 66%);
+        border: none;
+        border-radius: 50%;
+        padding: 0.8rem;
+    }
+
+    &  button:hover {
+        cursor: pointer;
+    }
+}
